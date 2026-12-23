@@ -3,7 +3,9 @@
 Davis Design Interactive, Fellowship Design Challenge, Fall 2026
 
 **Team:** 4 design fellows
-**My role:** [one sentence on what you did yourself]
+
+## Finished product
+[Try the interactive prototype](https://www.figma.com/proto/k1JMDVB9FyJfr52SqjnKCg/Team--1-D.I-Fall-Fellowship?node-id=54-9)
 
 ## The question
 How might we help people stay present in the real world while capturing the moments worth keeping?
